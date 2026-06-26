@@ -1,10 +1,26 @@
-- 👋 Hi, I’m @DDJsquad
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# 👋 Hi, I'm Junior
 
-<!---
-DDJsquad/DDJsquad is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Web Developer based in Cameroon, specializing in **PHP** and **Front-End Development**. I build complete web solutions, ranging from product catalogs and e-commerce platforms to custom administrative dashboards.
+
+* 🔭 Currently working on e-commerce projects with **Mobile Money / Orange Money API integrations** and **Stripe**
+* 💻 Main Tech Stack: PHP, MySQL, JavaScript, HTML5, CSS3
+* 🎓 Master's Degree in Computer Engineering — Ecole Nationale Superieure Polytechnique de Douala (ENSPD)
+* 🌍 Based in Douala, Cameroon
+
+## 🚀 Skills
+
+* Backend Development (PHP, MySQL)
+* Front-End Development (HTML, CSS, JavaScript)
+* E-commerce Solutions
+* Payment Gateway Integration
+* Database Design & Management
+* Responsive Web Design
+
+## 📫 Contact Me
+
+* Email: **[djouakepdiekepjunior@gmail.com](mailto:djouakepdiekepjunior@gmail.com)**
+* WhatsApp: **+237 671 384 110**
+
+---
+
+*"Turning ideas into reliable and scalable web solutions."*
