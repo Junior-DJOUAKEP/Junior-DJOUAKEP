@@ -113,7 +113,6 @@ I care about clean, reliable solutions that solve real problems for businesses: 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Junior-DJOUAKEP&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
----
 
 ## 📫 Let's Connect
 
