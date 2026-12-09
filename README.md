@@ -111,8 +111,11 @@ I care about clean, reliable solutions that solve real problems for businesses: 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Junior-DJOUAKEP&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Junior-DJOUAKEP&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Junior-DJOUAKEP&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Junior-DJOUAKEP&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
 </p>
 
 ---
