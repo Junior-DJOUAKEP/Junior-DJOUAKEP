@@ -120,7 +120,7 @@ I care about clean, reliable solutions that solve real problems for businesses: 
   <a href="https://wa.me/237680032438"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
   <a href="mailto:djouakepdiekepjunior@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <!-- Replace YOUR-LINKEDIN with your LinkedIn profile slug -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href=""><img src="https://img.shields.io/badge/Linkedhttps://www.linkedin.com/in/junior-djouakep-diekep-6233591b2In-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 <p align="center"><i>"Connect. Secure. Innovate."</i></p>
