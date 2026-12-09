@@ -113,11 +113,6 @@ I care about clean, reliable solutions that solve real problems for businesses: 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Junior-DJOUAKEP&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Junior-DJOUAKEP&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
-</p>
-
 ---
 
 ## 📫 Let's Connect
